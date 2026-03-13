@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment variables - IMPORTANT: Never commit credentials
+.env
+.env.local
+.env.bedrock
+*.pem
+*.key
+
+# Logs and traces
+*.log
+traces/*.json
+
+# Data files (keep structure, exclude large CSVs)
+data/base_data/*.csv
+data/report_data/*.csv
+!data/base_data/.gitkeep
+!data/report_data/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/

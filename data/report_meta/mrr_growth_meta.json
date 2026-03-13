@@ -1,0 +1,45 @@
+{
+  "id": 535,
+  "name": "Net MRR Growth",
+  "type": "CHART",
+  "period": "Month",
+  "short_desc": "Net increase or decrease in monthly recurring revenue during the period.",
+  "long_desc": "Net MRR Growth is the net increase or decrease in monthly recurring revenue during the period. Net MRR Growth = (New MRR + Reactivations + Upgrades + Free-to-paid MRR) - (Churn + Downgrades)",
+  "measures": [
+    "MRR GROWTH",
+    "NEW",
+    "REACTIVATION",
+    "UPGRADE",
+    "FREE TO PAID",
+    "MRR CHURN",
+    "MRR DOWNGRADE",
+    "Resumed MRR",
+    "NEGATIVE PAID TO PAUSE",
+    "ACTIVE TO TRIAL",
+    "FLUCTUATION"
+  ],
+  "attributes": [
+    "MONTH AND YEAR"
+  ],
+  "vud_columns": [
+    "Subscription ID",
+    "Company Name",
+    "Email",
+    "Active For (Days)",
+    "Current Plan",
+    "Current MRR",
+    "MRR",
+    "MRR Impact",
+    "MRR Status",
+    "MRR Sub Status",
+    "Currency",
+    "Created At",
+    "Activated At",
+    "Customer ID",
+    "Last Name",
+    "First Name"
+  ],
+  "tags": ["Recurring Revenue"],
+  "visual_type": "combo",
+  "sub_type": "stackedbar"
+}
